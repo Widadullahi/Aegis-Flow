@@ -19,14 +19,16 @@ export function PWAInstallButton({ compact = false }: PWAInstallButtonProps) {
       <button
         type="button"
         onClick={install}
+        aria-label="Install App"
+        title="Install App"
         className={
           compact
-            ? 'inline-flex items-center gap-1.5 px-3 py-1.5 text-[12.5px] font-medium text-slate-200 bg-white/[0.06] border border-white/[0.1] rounded-md hover:bg-white/[0.12] hover:text-white transition-colors whitespace-nowrap shrink-0'
-            : 'inline-flex items-center gap-2 px-3.5 py-2 text-[13px] font-medium text-slate-200 bg-white/[0.06] border border-white/[0.1] rounded-md hover:bg-white/[0.12] hover:text-white transition-colors whitespace-nowrap shrink-0'
+            ? 'inline-flex items-center justify-center gap-1.5 px-2 sm:px-3 py-1.5 text-[12.5px] font-medium text-slate-200 bg-white/[0.06] border border-white/[0.1] rounded-md hover:bg-white/[0.12] hover:text-white transition-colors whitespace-nowrap shrink-0'
+            : 'inline-flex items-center justify-center gap-2 px-3.5 py-2 text-[13px] font-medium text-slate-200 bg-white/[0.06] border border-white/[0.1] rounded-md hover:bg-white/[0.12] hover:text-white transition-colors whitespace-nowrap shrink-0'
         }
       >
-        <Download className="h-3.5 w-3.5 text-[#60A5FA]" />
-        Install App
+        <Download className="h-3.5 w-3.5 text-[#60A5FA] shrink-0" />
+        <span className={compact ? 'hidden sm:inline' : ''}>Install App</span>
       </button>
     );
   }
@@ -37,14 +39,16 @@ export function PWAInstallButton({ compact = false }: PWAInstallButtonProps) {
         <button
           type="button"
           onClick={() => setShowIOSGuide(true)}
+          aria-label="Install on iOS"
+          title="Install on iOS"
           className={
             compact
-              ? 'inline-flex items-center gap-1.5 px-3 py-1.5 text-[12.5px] font-medium text-slate-200 bg-white/[0.06] border border-white/[0.1] rounded-md hover:bg-white/[0.12] hover:text-white transition-colors whitespace-nowrap shrink-0'
-              : 'inline-flex items-center gap-2 px-3.5 py-2 text-[13px] font-medium text-slate-200 bg-white/[0.06] border border-white/[0.1] rounded-md hover:bg-white/[0.12] hover:text-white transition-colors whitespace-nowrap shrink-0'
+              ? 'inline-flex items-center justify-center gap-1.5 px-2 sm:px-3 py-1.5 text-[12.5px] font-medium text-slate-200 bg-white/[0.06] border border-white/[0.1] rounded-md hover:bg-white/[0.12] hover:text-white transition-colors whitespace-nowrap shrink-0'
+              : 'inline-flex items-center justify-center gap-2 px-3.5 py-2 text-[13px] font-medium text-slate-200 bg-white/[0.06] border border-white/[0.1] rounded-md hover:bg-white/[0.12] hover:text-white transition-colors whitespace-nowrap shrink-0'
           }
         >
-          <Share className="h-3.5 w-3.5 text-[#60A5FA]" />
-          Install on iOS
+          <Share className="h-3.5 w-3.5 text-[#60A5FA] shrink-0" />
+          <span className={compact ? 'hidden sm:inline' : ''}>Install on iOS</span>
         </button>
 
         {showIOSGuide && (

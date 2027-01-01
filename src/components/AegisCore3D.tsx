@@ -611,22 +611,22 @@ export function AegisCore3D() {
 
   if (webglUnavailable) {
     return (
-      <div className="relative w-full h-full min-h-[420px] flex items-center justify-center">
+      <div className="relative w-full h-[280px] sm:h-[380px] lg:h-full lg:min-h-[580px] overflow-hidden rounded-2xl flex items-center justify-center">
         <img
           src="/src/assets/images/aegisflow-devpost-thumbnail.jpg"
           alt="AegisFlow titanium and sapphire core"
           referrerPolicy="no-referrer"
-          className="w-full h-full object-cover rounded-2xl"
+          className="w-full h-full object-cover"
         />
       </div>
     );
   }
 
   return (
-    <div className="relative w-full h-full min-h-[420px] lg:min-h-[580px]">
+    <div className="relative w-full h-[300px] sm:h-[400px] lg:h-full lg:min-h-[580px] overflow-hidden">
       <div
         ref={mountRef}
-        className="w-full h-full cursor-grab active:cursor-grabbing"
+        className="absolute inset-0 w-full h-full cursor-grab active:cursor-grabbing"
         aria-label="Interactive 3D AegisFlow titanium and sapphire gyroscope core"
       />
     </div>

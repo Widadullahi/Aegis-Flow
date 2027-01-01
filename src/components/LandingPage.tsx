@@ -17,12 +17,12 @@ export function LandingPage({ onLaunchConsole, onOpenSection }: LandingPageProps
     <div className="min-h-screen bg-[#070A10] text-[#F1F5F9] overflow-x-clip">
       {/* Top Bar — Strict 3-Zone Contract */}
       <header className="sticky top-0 z-40 h-16 border-b border-white/[0.08] bg-[#070A10]/90 backdrop-blur-md">
-        <div className="max-w-[1360px] h-full mx-auto px-6 lg:px-10 flex items-center justify-between gap-8">
+        <div className="max-w-[1360px] h-full mx-auto px-4 sm:px-6 lg:px-10 flex items-center justify-between gap-2 sm:gap-6">
           <a
             href="#top"
-            className="inline-flex items-center gap-2.5 text-[18px] font-bold tracking-tight text-white whitespace-nowrap shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#3B82F6] rounded"
+            className="inline-flex items-center gap-2 sm:gap-2.5 text-[16px] sm:text-[18px] font-bold tracking-tight text-white whitespace-nowrap shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#3B82F6] rounded"
           >
-            <BrandLogo size={30} />
+            <BrandLogo size={28} />
             <span>AegisFlow</span>
           </a>
 
@@ -47,15 +47,16 @@ export function LandingPage({ onLaunchConsole, onOpenSection }: LandingPageProps
             </a>
           </nav>
 
-          <div className="flex items-center gap-2.5 shrink-0">
+          <div className="flex items-center gap-2 shrink-0">
             <PWAInstallButton compact />
             <button
               type="button"
               onClick={() => onLaunchConsole()}
-              className="inline-flex items-center gap-2 px-4 py-2 text-[13px] font-medium text-white bg-[#2563EB] rounded-md hover:bg-[#1D4ED8] transition-colors whitespace-nowrap shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-offset-[#070A10] focus-visible:ring-[#3B82F6]"
+              className="inline-flex items-center gap-1.5 sm:gap-2 px-3 sm:px-4 py-1.5 sm:py-2 text-[12.5px] sm:text-[13px] font-medium text-white bg-[#2563EB] rounded-md hover:bg-[#1D4ED8] transition-colors whitespace-nowrap shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-offset-[#070A10] focus-visible:ring-[#3B82F6]"
             >
-              Launch Console
-              <ArrowRight className="h-3.5 w-3.5" />
+              <span className="sm:hidden">Launch</span>
+              <span className="hidden sm:inline">Launch Console</span>
+              <ArrowRight className="h-3.5 w-3.5 shrink-0" />
             </button>
           </div>
         </div>
@@ -64,7 +65,7 @@ export function LandingPage({ onLaunchConsole, onOpenSection }: LandingPageProps
       <main id="top">
         {/* Cinematic Split Hero + Live Interactive 3D Aegis Core */}
         <section className="relative bg-obsidian-grid hero-cobalt-wash border-b border-white/[0.07]">
-          <div className="max-w-[1360px] mx-auto px-6 lg:px-10 pt-10 pb-12 lg:py-14 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-stretch min-h-[calc(100vh-4rem)] max-h-[920px]">
+          <div className="max-w-[1360px] mx-auto px-4 sm:px-6 lg:px-10 pt-8 pb-10 lg:py-14 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-stretch lg:min-h-[calc(100vh-4rem)] lg:max-h-[920px]">
             <div className="lg:col-span-6 flex flex-col justify-center space-y-7 py-4">
               <motion.p
                 initial={{ opacity: 0, y: 12 }}
@@ -123,19 +124,19 @@ export function LandingPage({ onLaunchConsole, onOpenSection }: LandingPageProps
                 initial={{ opacity: 0 }}
                 animate={{ opacity: 1 }}
                 transition={{ duration: 0.7, delay: 0.34 }}
-                className="grid grid-cols-3 gap-6 pt-8 mt-2 border-t border-white/[0.08] max-w-lg"
+                className="grid grid-cols-3 gap-3 sm:gap-6 pt-6 sm:pt-8 mt-2 border-t border-white/[0.08] max-w-lg"
               >
                 <div>
-                  <div className="font-mono-num text-[20px] font-semibold text-white">4 Stages</div>
-                  <div className="text-[12px] text-slate-400 mt-0.5">Plan · Gate · Work · Verify</div>
+                  <div className="font-mono-num text-[15px] sm:text-[20px] font-semibold text-white">4 Stages</div>
+                  <div className="text-[11px] sm:text-[12px] text-slate-400 mt-0.5">Plan · Gate · Work · Verify</div>
                 </div>
                 <div>
-                  <div className="font-mono-num text-[20px] font-semibold text-white">Default Deny</div>
-                  <div className="text-[12px] text-slate-400 mt-0.5">Role-scoped tool access</div>
+                  <div className="font-mono-num text-[15px] sm:text-[20px] font-semibold text-white">Default Deny</div>
+                  <div className="text-[11px] sm:text-[12px] text-slate-400 mt-0.5">Role-scoped tool access</div>
                 </div>
                 <div>
-                  <div className="font-mono-num text-[20px] font-semibold text-white">SHA-256</div>
-                  <div className="text-[12px] text-slate-400 mt-0.5">Signed event audit chain</div>
+                  <div className="font-mono-num text-[15px] sm:text-[20px] font-semibold text-white">SHA-256</div>
+                  <div className="text-[11px] sm:text-[12px] text-slate-400 mt-0.5">Signed event audit chain</div>
                 </div>
               </motion.div>
             </div>
@@ -392,7 +393,7 @@ export function LandingPage({ onLaunchConsole, onOpenSection }: LandingPageProps
             <BrandLogo size={24} />
             <span>AegisFlow</span>
           </div>
-          <div className="flex flex-wrap items-center gap-6">
+          <div className="flex flex-wrap items-center justify-center gap-x-6 gap-y-2">
             <button type="button" onClick={() => onLaunchConsole()} className="hover:text-white transition-colors">
               Orchestrator
             </button>

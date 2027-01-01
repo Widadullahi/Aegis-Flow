@@ -403,19 +403,19 @@ export default function App() {
             />
 
             <div className="flex-1 min-w-0 flex flex-col">
-              <header className="sticky top-0 z-30 h-14 bg-[#090D16]/95 backdrop-blur-md border-b border-white/[0.08] px-5 lg:px-8 flex items-center justify-between gap-4">
-                <div className="flex items-center gap-3 min-w-0">
+              <header className="sticky top-0 z-30 h-14 bg-[#090D16]/95 backdrop-blur-md border-b border-white/[0.08] px-3.5 sm:px-5 lg:px-8 flex items-center justify-between gap-2 sm:gap-4">
+                <div className="flex items-center gap-2 sm:gap-3 min-w-0">
                   <button
                     type="button"
                     onClick={() => setMobileNavOpen(true)}
                     aria-label="Open navigation"
-                    className="lg:hidden p-1.5 -ml-1.5 text-slate-400 hover:text-white rounded"
+                    className="lg:hidden p-1.5 -ml-1 text-slate-400 hover:text-white rounded shrink-0"
                   >
                     <Menu className="h-5 w-5" />
                   </button>
                   <div className="flex items-center gap-2 text-[13.5px] min-w-0 truncate">
-                    <span className="text-slate-400 whitespace-nowrap">AegisFlow</span>
-                    <span className="text-slate-600" aria-hidden="true">
+                    <span className="hidden sm:inline text-slate-400 whitespace-nowrap">AegisFlow</span>
+                    <span className="hidden sm:inline text-slate-600" aria-hidden="true">
                       /
                     </span>
                     <span className="font-semibold text-white truncate">
@@ -424,16 +424,17 @@ export default function App() {
                   </div>
                 </div>
 
-                <div className="flex items-center gap-2.5 shrink-0">
+                <div className="flex items-center gap-2 shrink-0">
                   <PWAInstallButton compact />
                   <button
                     type="button"
                     onClick={() => handleRunMission()}
                     disabled={isRunning || prompt.trim().length < 6}
-                    className="inline-flex items-center gap-1.5 px-3.5 py-1.5 text-[13px] font-medium text-white bg-[#2563EB] rounded-md hover:bg-[#1D4ED8] disabled:opacity-50 whitespace-nowrap shrink-0"
+                    className="inline-flex items-center gap-1.5 px-3 sm:px-3.5 py-1.5 text-[12.5px] sm:text-[13px] font-medium text-white bg-[#2563EB] rounded-md hover:bg-[#1D4ED8] disabled:opacity-50 whitespace-nowrap shrink-0"
                   >
-                    <Play className="h-3.5 w-3.5" />
-                    {isRunning ? 'Running…' : 'Run Mission'}
+                    <Play className="h-3.5 w-3.5 shrink-0" />
+                    <span className="sm:hidden">{isRunning ? 'Run…' : 'Run'}</span>
+                    <span className="hidden sm:inline">{isRunning ? 'Running…' : 'Run Mission'}</span>
                   </button>
                 </div>
               </header>
